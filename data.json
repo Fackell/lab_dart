@@ -1,0 +1,20 @@
+[
+  {
+    "id": 2,
+    "name": "Milkshake",
+    "category": "Cocktail",
+    "alcoholic": false
+  },
+  {
+    "id": 3,
+    "name": "cool cocktail",
+    "category": "Shot",
+    "alcoholic": false
+  },
+  {
+    "id": 4,
+    "name": "Margarita",
+    "category": "Cocktail",
+    "alcoholic": true
+  }
+]
